@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>QuickBite - Checkout</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h2>QuickBite</h2>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="index.html#menu">Menu</a>
+        </nav>
+    </header>
+
+    <!-- Checkout Section -->
+    <section id="checkout">
+
+        <h1>Complete Your Order</h1>
+        <p>Enter your delivery details below.</p>
+
+        <!-- Customer Form -->
+        <form id="checkoutForm">
+         <!-- Order Summary -->
+<div id="orderSummary">
+    <h2>Your Order Summary</h2>
+    <div id="checkoutItems"></div>
+
+    <h3>Total: ₹<span id="checkoutTotal">0</span></h3>
+</div>
+            <h2>Delivery Details</h2>
+
+            <label>Full Name</label>
+            <input
+                type="text"
+                id="customerName"
+                placeholder="Enter your name"
+                required
+            >
+
+            <label>Mobile Number</label>
+            <input
+                type="tel"
+                id="mobile"
+                placeholder="Enter your mobile number"
+                pattern="[0-9]{10}"
+                required
+            >
+
+            <label>Delivery Address</label>
+            <textarea
+                id="address"
+                placeholder="Enter your full address"
+                required
+            ></textarea>
+
+            <button type="submit">
+                Place Order
+            </button>
+
+        </form>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
